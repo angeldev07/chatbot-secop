@@ -1,0 +1,14 @@
+[theme]
+# Paleta institucional Universidad Francisco de Paula Santander
+primaryColor = "#BC0017"          # Rojo UFPS (188, 0, 23)
+backgroundColor = "#FFFFFF"       # Blanco
+secondaryBackgroundColor = "#F2F2F2"  # Gris claro
+textColor = "#000000"             # Negro
+font = "sans serif"
+
+[server]
+maxUploadSize = 50
+headless = true
+
+[browser]
+gatherUsageStats = false
